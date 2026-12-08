@@ -20,7 +20,7 @@ async function install(): Promise<void> {
     // todo: check if installed version is the same!
   }
 
-  const ktlintVersion = '1.8.0'
+  const ktlintVersion = '2.0.0'
   console.log(`downloading ktlint ${ktlintVersion} from github, may take some time...`)
 
   const url = `https://github.com/pinterest/ktlint/releases/download/${ktlintVersion}/ktlint`

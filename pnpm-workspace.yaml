@@ -2,5 +2,5 @@ allowBuilds:
   esbuild: true
 publicHoistPattern:
   - oxlint
-  - 'oxlint-tsgolint'
   - oxfmt
+  - tsrs

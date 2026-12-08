@@ -43,7 +43,7 @@
   "engines": {
     "node": ">=20.13.0"
   },
-  "packageManager": "pnpm@12.3.2",
+  "packageManager": "pnpm@12.28.0",
   "version": "0.0.0",
   "description": "ktlint, conveniently published to npm registry",
   "keywords": [
